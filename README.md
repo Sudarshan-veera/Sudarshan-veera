@@ -30,6 +30,7 @@ Currently pursuing the academic-level CCNA course, studying **Module 3: CCNA —
 
 - <img src="assets/logo-altium.png" width="20"/> **Altium – PCB Design** (2026) — [Certificate](assets/altium-pcb-design-2026.pdf)
 - <img src="https://cdn.simpleicons.org/udemy/A435F0" width="20"/> **Verilog HDL: VLSI Hardware Design Comprehensive Masterclass** – Udemy (2026) — [Certificate](https://www.udemy.com/certificate/UC-31514106-8c25-4d97-9ec2-4c72bcf5e9f2/)
+- <img src="https://cdn.simpleicons.org/udemy/A435F0" width="20"/> **Power BI and Python for Advanced Analytics and BI** – Udemy (2026) — [Certificate](assets/power-bi-python-udemy-2026.jpeg)
 - <img src="assets/logo-swayam.png" width="20"/> **NPTEL Data Science with Python** (2025) — [Certificate](assets/nptel-data-science-python-2025.jpeg)
 - <img src="assets/logo-matlab.png" width="20"/> **MATLAB Onramp** (2025) — [Certificate](assets/matlab-onramp-2025.pdf)
 - <img src="assets/logo-matlab.png" width="20"/> **Simulink Onramp** (2026) — [Certificate](assets/simulink-onramp-2026.pdf)
